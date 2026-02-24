@@ -1,0 +1,6 @@
+{
+    "targetProcess": "PTRJ_IFES_Integrator.exe",
+    "startTime": "21:00",
+    "endTime": "04:00",
+    "enabled": true
+}
